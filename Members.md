@@ -16,6 +16,8 @@ José Ovando Ovando Ricárdez
 
 Manuel Azaid Ordaz Arias
 
+Gustavo San Luis Briseño
+
 # Collaborators
 
 MSc. Marco Antonio Espina Ordoñez 
