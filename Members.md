@@ -18,11 +18,11 @@ Manuel Azaid Ordaz Arias
 
 # Collaborators
 
-Marco Antonio Espina Ordoñez 
+MSc. Marco Antonio Espina Ordoñez 
 
 # Visitors
 
-Laura Díaz Álvarez
+MSc. Laura Díaz Álvarez
 
 # Former members
 
