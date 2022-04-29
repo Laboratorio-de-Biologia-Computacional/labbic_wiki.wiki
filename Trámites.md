@@ -1,6 +1,7 @@
 # Internos INER
 * [Directorio del INER](https://drive.google.com/file/d/15gL8RcxoIs5RiJnr7whSUQNgfEO2YApL/view?usp=sharing)
-* [Hoja membretada INER 2022] (https://github.com/Labbic-INER/labbic_wiki/wiki) 
+* [Hoja membretada INER 2022](https://docs.google.com/document/d/1OvJits8PbBDVQY893C9vAqW_xWuObpXZbedf5STIFfk/edit?usp=sharing) 
+
 
 ## Dar de alta una computadora
 1. Llenar Registro de Bienes Propiedad de Terceros (RBPT) y hacer con tres copias
