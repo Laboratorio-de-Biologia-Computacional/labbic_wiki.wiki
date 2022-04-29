@@ -1,0 +1,1 @@
+Notes for new students and members
