@@ -1,4 +1,4 @@
-# Investigadoras
+# Researchers
 
 Dra Yalbi Itzel Balderas Martínez
 
@@ -6,8 +6,8 @@ Dra Elizabeth Santiago del Angel
 
 Dra Mariana Esther Martínez Sánchez
 
-# Alumnos
+# Students
 
-# Antiguos miembros
+# Former members
 
 Dr Alberto Iván Salido Guadarrama 
