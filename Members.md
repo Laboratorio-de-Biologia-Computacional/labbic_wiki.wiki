@@ -20,6 +20,10 @@ Manuel Azaid Ordaz Arias
 
 Marco Antonio Espina Ordoñez 
 
+# Visitors
+
+Laura Díaz Álvarez
+
 # Former members
 
 Dr. Alberto Iván Salido Guadarrama 
