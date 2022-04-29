@@ -1,13 +1,25 @@
 # Researchers
 
-Dra Yalbi Itzel Balderas Martínez
+Dr. Yalbi Itzel Balderas Martínez
 
-Dra Elizabeth Santiago del Angel
+Dr. Elizabeth Santiago del Angel
 
-Dra Mariana Esther Martínez Sánchez
+Dr. Mariana Esther Martínez Sánchez
 
 # Students
 
+Jhonny Rodríguez López
+
+Emiliano Juárez López
+
+José Ovando Ovando Ricárdez
+
+Manuel Azaid Ordaz Arias
+
+# Collaborators
+
+Marco Antonio Espina Ordoñez 
+
 # Former members
 
-Dr Alberto Iván Salido Guadarrama 
+Dr. Alberto Iván Salido Guadarrama 
