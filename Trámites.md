@@ -10,3 +10,6 @@
 4. Sellar SC y copia de RBPT en Informática junto al OIC.
 5. Llevar a Redes SC con sello de recibido y de ser posible el equipo, si no solicitar configuración in situ.
 6. Presentar el RBPT en la entrada del INER cada vez que se salga.
+
+# Externos INER
+## Proceso de titulación alumnos de la Universidad Juárez Autónoma de Tabasco (UJAT)
