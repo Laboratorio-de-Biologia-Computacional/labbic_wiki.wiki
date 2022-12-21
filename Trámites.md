@@ -4,10 +4,10 @@
 
 
 ## Dar de alta una computadora
-1. Llenar [Registro de Bienes Propiedad de Terceros](https://docs.google.com/document/d/1Rr31blApzwN1DnL1TMA4Oz62VpF2QroY/edit?usp=sharing&ouid=117300881915595890489&rtpof=true&sd=true) (RBPT) y hacer con tres copias
-2. Llenar [Solicitud de WiFi](https://docs.google.com/document/d/1RfT7Dz8nWRQbIJ3X2CKiQuKC4U58vHGx/edit?usp=sharing&ouid=117300881915595890489&rtpof=true&sd=true) (SC) y hacer dos copias
+1. Llenar [Registro de Bienes Propiedad de Terceros](https://docs.google.com/document/d/1Rr31blApzwN1DnL1TMA4Oz62VpF2QroY/edit?usp=sharing&ouid=117300881915595890489&rtpof=true&sd=true) (RBPT) y generar tres copias
+2. Llenar [Solicitud de WiFi](https://docs.google.com/document/d/1RfT7Dz8nWRQbIJ3X2CKiQuKC4U58vHGx/edit?usp=sharing&ouid=117300881915595890489&rtpof=true&sd=true) (SC) y generar dos copias
 3. Sellar RBPT en Recursos Materiales. Quedarse con original y una copia.
-4. Sellar SC y copia de RBPT en Informática junto al OIC.
+4. Sellar SC y copia de RBPT en Informática junto al Órgano Interno de Control.
 5. Llevar a Redes SC con sello de recibido y de ser posible el equipo, si no solicitar configuración in situ.
 6. Presentar el RBPT en la entrada del INER cada vez que se salga.
 
