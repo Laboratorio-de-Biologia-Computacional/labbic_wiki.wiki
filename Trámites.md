@@ -9,7 +9,7 @@
 3. Sellar el RBPT en Recursos Materiales. Quedarse con original y una copia.
 4. Sellar la SW y copia de RBPT en Informática junto al Órgano Interno de Control.
 5. Llevar a Redes la SW con sello de recibido y de ser posible el equipo, si no solicitar configuración **in situ**.
-6. Presentar el RBPT en la entrada del INER cada vez que se salga.
+6. Presentar el RBPT en la entrada del INER al salir de la institución con el equipo.
 
 # Externos INER
 ## Proceso de titulación alumnos de la Universidad Juárez Autónoma de Tabasco (UJAT)
