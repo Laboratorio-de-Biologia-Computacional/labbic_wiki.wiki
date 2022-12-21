@@ -34,6 +34,8 @@ B.S. Bismarck Vázquez Almazán
 
 # Collaborators
 
+Dr. Yair Romero López
+
 Dr. José Guadalupe Cisneros Lira
 
 MSc. Marco Antonio Espina Ordoñez 
