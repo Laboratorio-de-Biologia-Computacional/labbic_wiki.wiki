@@ -1,4 +1,3 @@
-Projects and publications
 
 # Modelling the immune system
 
