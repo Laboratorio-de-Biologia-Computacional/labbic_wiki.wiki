@@ -40,4 +40,7 @@ MSc. Marco Antonio Espina Ordoñez
 
 # Former members
 
+Dr. Ali Berenice Posada Reyes
+
 Dr. Alberto Iván Salido Guadarrama 
+
