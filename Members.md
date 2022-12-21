@@ -12,7 +12,7 @@ Manuel Azaid Ordaz Arias (Bachelor in Genomic Sciencies, Center for Genomic Scie
 
 B.S. José Ovando Ovando Ricárdez (Technician in Bioinformatics, Ohio University)
 
-Gustavo San Luis Briseño (Bachelor in Computation, Instituto Tecnológico de Zacatepec, México)
+Gustavo San Luis Briseño (Computational Systems Engineering, Instituto Tecnológico de Zacatepec, México)
 
 Emiliano Juárez López (Bachelor in Biology, Facultad de Ciencias, UNAM, México)
 
