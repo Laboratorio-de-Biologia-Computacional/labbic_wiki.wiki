@@ -34,11 +34,11 @@ B.S. Bismarck Vázquez Almazán
 
 # Collaborators
 
-Dr. Yair Romero López
+Dr. Yair Romero López (Facultad Ciencias, UNAM, México)
 
-Dr. José Guadalupe Cisneros Lira
+Dr. José Guadalupe Cisneros Lira (INER)
 
-MSc. Marco Antonio Espina Ordoñez 
+MSc. Marco Antonio Espina Ordoñez (INER)
 
 # Former members
 
