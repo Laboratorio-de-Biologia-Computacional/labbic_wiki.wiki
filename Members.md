@@ -8,19 +8,19 @@ Dr. Mariana Esther Martínez Sánchez
 
 # Students
 
-Manuel Azaid Ordaz Arias
+Manuel Azaid Ordaz Arias (Bachelor in Genomic Sciencies, Center for Genomic Sciences, UNAM, México)
 
-B.S. José Ovando Ovando Ricárdez
+B.S. José Ovando Ovando Ricárdez (Technician in Bioinformatics, Ohio University)
 
-Gustavo San Luis Briseño
+Gustavo San Luis Briseño (Bachelor in Computation, Instituto Tecnológico de Zacatepec, México)
 
-Emiliano Juárez López
+Emiliano Juárez López (Bachelor in Biology, Facultad de Ciencias, UNAM, México)
 
-Jhonny Rodríguez López
+Jhonny Rodríguez López (Bachelor in Genomic Science, Universidad Juárez Autónoma de Tabasco, México)
 
-B.S. Luis Alberto Meza Cova
+B.S. Luis Alberto Meza Cova (Master in Biochemistry, UNAM - INER)
 
-B.S. Alfredo Morales Salazar
+B.S. Alfredo Morales Salazar (Master in Biological Sciences, UNAM - INER)
 
 # Visitors
 
@@ -34,11 +34,17 @@ B.S. Bismarck Vázquez Almazán
 
 # Collaborators
 
+Dr. Miguel Negreros (INER)
+
 Dr. Yair Romero López (Facultad Ciencias, UNAM, México)
+
+Dr. Arnoldo Aquino (INER)
 
 Dr. José Guadalupe Cisneros Lira (INER)
 
 MSc. Marco Antonio Espina Ordoñez (INER)
+
+Dr. Daniel Pérez Calixto (INMEGEN)
 
 # Former members
 
