@@ -8,7 +8,7 @@
 2. Llenar [Solicitud de WiFi](https://docs.google.com/document/d/1RfT7Dz8nWRQbIJ3X2CKiQuKC4U58vHGx/edit?usp=sharing&ouid=117300881915595890489&rtpof=true&sd=true) (SW) y generar dos copias
 3. Sellar el RBPT en Recursos Materiales. Quedarse con original y una copia.
 4. Sellar la SW y copia de RBPT en Informática junto al Órgano Interno de Control.
-5. Llevar a Redes la SW con sello de recibido y de ser posible el equipo, si no solicitar configuración **in situ**.
+5. Llevar a Redes la SW con sello de recibido y de ser posible el equipo, si no solicitar configuración *in situ*.
 6. Presentar el RBPT en la entrada del INER al salir de la institución con el equipo.
 
 # Externos INER
