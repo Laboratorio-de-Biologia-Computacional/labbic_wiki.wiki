@@ -18,17 +18,25 @@ Emiliano Juárez López
 
 Jhonny Rodríguez López
 
-# Collaborators
+B.S. Luis Alberto Meza Cova
 
-Dr. José Guadalupe Cisneros Lira
-
-MSc. Marco Antonio Espina Ordoñez 
+B.S. Alfredo Morales Salazar
 
 # Visitors
 
 MSc. Laura Díaz Álvarez
 
+Montserrat Derio González
+
+B.S. Miguel Ángel Benitez Zuñiga
+
 B.S. Bismarck Vázquez Almazán
+
+# Collaborators
+
+Dr. José Guadalupe Cisneros Lira
+
+MSc. Marco Antonio Espina Ordoñez 
 
 # Former members
 
