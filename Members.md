@@ -14,7 +14,7 @@ Manuel Azaid Ordaz Arias (Bachelor in Genomic Sciencies, Center for Genomic Scie
 
 B.S. José Ovando Ovando Ricárdez (Technician in Bioinformatics, Ohio University)
 
-Emiliano Juárez López (Bachelor in Biology, Facultad de Ciencias, UNAM, México)
+[Emiliano Juárez López](https://emiliano-juarez.github.io/) (Bachelor in Biology, Facultad de Ciencias, UNAM, México)
 
 Jhonny Rodríguez López (Bachelor in Genomic Science, Universidad Juárez Autónoma de Tabasco, México)
 
