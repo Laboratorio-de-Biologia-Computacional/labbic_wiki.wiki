@@ -11,5 +11,8 @@
 5. Llevar a Redes la SW con sello de recibido y de ser posible el equipo, si no solicitar configuración *in situ*.
 6. Presentar el RBPT [o formato de ingreso de equipo] en la entrada del INER al salir de la institución con el equipo.
 
+
+
+
 # Externos INER
 ## Proceso de titulación alumnos de la Universidad Juárez Autónoma de Tabasco (UJAT)
