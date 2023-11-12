@@ -77,6 +77,13 @@ Se deben firmar las tarjetas con el cambio de muebles, todo de acuerdo al númer
 ## Dar de baja un bien del inventario
 La baja se realiza con el C. Daniel Zarco Cruz de Almacén de Activo Fijo. Se debe llenar un formato.
 
+## Imprimir un póster
+Para realizar la impresión de póster se debe considerar lo siguiente: 
+* Debe existir presupuesto para imprimir dicho póster, de preferencia se debe planear con tiempo y apartar dicho monto. 
+* Se debe conseguir el formato impreso que está en el área de audiovisuales (solicitarlo físicamente). 
+* Se debe llenar el documento, y debe ir firmado por el Director de investigación.
+* Una vez que esté listo se deja en el área de audiovisuales para que sea firmado y aprobado por dicha área (preguntar en extensión 5147).
+* El póster debe ser enviado por e-mail a [audiovisualiner@gmail.com](mailto:audiovisualiner@gmail.com) para que sea revisado en cuanto a medidas, calidad, etc, previo a su impresión. La entrega es de 2 días, y su horario se extiende hasta las 5 pm, pero es mejor preguntar antes la fecha de entrega.
 
 # Externos INER
 ## Proceso de titulación alumnos de la Universidad Juárez Autónoma de Tabasco (UJAT)
