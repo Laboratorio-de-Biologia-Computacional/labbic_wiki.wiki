@@ -94,5 +94,19 @@ Ambos documentos llevan firma del Director de Investigación.
 Cada determinado tiempo se requiere [evaluar el desempeño](https://drive.google.com/file/d/1FOPWiax5cbUNl7AWHF3NsInkWx8p7gMP/view?usp=sharing) del personal del laboratorio
 Se debe llenar el siguiente [formato a](https://drive.google.com/file/d/1LxCrj3AusNr2Qoaqlk1Wiytu9qOvvQfL/view?usp=sharing) y entregar con la Lic. Araceli Guillén Rea Jefa del Departamento de Empleo y Capacitación (Edificio principal subiendo a la izquierda).
 
+## Solicitud de mantenimiento
+La línea telefónica para mantenimiento 5310 ó 5138. El área de mantemiento realiza distintas actividades como son: 
+* Cambio de cerraduras
+* Instalación eléctrica
+* Instalación de pizarrón, perchero
+* Trabajos de carpintería
+* Solicitud de trabajos externos (colocación de persianas)
+
+Se debe realizar oficio con [formato específico](https://docs.google.com/document/d/131hFeYynNEHW_Elhkhf3FnV5seIUeZJ0/edit?usp=sharing&ouid=108713018298005478988&rtpof=true&sd=true) - mantenimiento es quien asigna folio (llevar dos copias).
+
+Para solicitudes mayores, hablar con el Ing. Omar A. Vértiz Díaz. Jefe del departamento de Mantenimiento, Conservación y Construcción. Ext 5115. Su asistente es: Martha Lozano. 
+
+Para solicitar las persianas es con el Ing. Ulises ext 5138.
+
 # Externos INER
 ## Proceso de titulación alumnos de la Universidad Juárez Autónoma de Tabasco (UJAT)
