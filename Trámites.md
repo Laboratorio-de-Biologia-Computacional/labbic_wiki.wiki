@@ -86,7 +86,7 @@ Para realizar la impresión de póster se debe considerar lo siguiente:
 * El póster debe ser enviado por e-mail a [audiovisualiner@gmail.com](mailto:audiovisualiner@gmail.com) para que sea revisado en cuanto a medidas, calidad, etc, previo a su impresión. La entrega es de 2 días, y su horario se extiende hasta las 5 pm, pero es mejor preguntar antes la fecha de entrega.
 
 ## Permiso de comisión 
-Es el permiso que se solicita para asistir a un congreso (e.g. duración de una semana), se realiza [una solicitud de beca-tiempo](http://www.iner.salud.gob.mx/descargas/comisioncapacitacion/FORMATO-INER-CCMC-01072017.pdf). Un ejemplo de cómo se llena este formato se encuentra en la carpeta de Asistencia - Revisar mes de noviembre 2022
+Es el permiso que se solicita para asistir a un congreso (e.g. duración de una semana), se realiza [una solicitud de beca-tiempo](http://www.iner.salud.gob.mx/descargas/comisioncapacitacion/FORMATO-INER-CCMC-01072017.pdf). Un ejemplo de cómo se llena este formato se encuentra en la carpeta de Asistencia - Revisar mes de noviembre 2022.
 Si el permiso tiene una duración de dos semanas o más aprox - hay que redactar un oficio, del Director de Investigación a Relaciones Laborales (preguntar con el Lic. Xavier Olea [luis.olea@iner.gob.mx](mailto:luis.olea@iner.gob.mx)). Este documento puede realizarlo la Lic. Adriana Espinosa.
 Ambos documentos llevan firma del Director de Investigación.
 
