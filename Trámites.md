@@ -14,9 +14,7 @@
 ## Ingreso de nuevo estudiante 
 
 1. Escribir un correo dirigido a la Dra. Margarita Fernández Vega, Jefa del Departamento de Formación de Pregrado
-[dra.fernandez.iner@gmail.com](mailto:dra.fernandez.iner@gmail.com)
-Con copia a [formacionpregrado.2019@gmail.com](mailto:formacionpregrado.2019@gmail.com)
-En dicho correo se debe mandar una carta solicitando la realización del servicio social o tesis donde se informe la aceptación del o la estudiante, siempre y cuando se cumpla con:
+[dra.fernandez.iner@gmail.com](mailto:dra.fernandez.iner@gmail.com) con copia a [formacionpregrado.2019@gmail.com](mailto:formacionpregrado.2019@gmail.com). En dicho correo se debe mandar una carta solicitando la realización del servicio social o tesis donde se informe la aceptación del o la estudiante, siempre y cuando se cumpla con:
 
 * Promedio mínimo de 8
 * Créditos cubiertos al menos con un 75%
@@ -33,7 +31,7 @@ Datos de el o la estudiante:
 * Describir actividades a realizar
 * Firma de la tutora y Vo. Bo. del jefe del área
 
-IMPORTANTE: Es importante considerar que la respuesta puede tomar tiempo (tal como se establece en los puntos de abajo o inclusive puede demorar una semana) sin embargo, se pueden ir preparando los requisitos que se pedirían, los cuales están indicados en el punto 2.
+IMPORTANTE: Es importante considerar que la respuesta puede tomar tiempo (tal como se establece en los puntos de abajo, como mínimo demora una semana); sin embargo, se pueden ir preparando los requisitos que se pedirían, los cuales están indicados en el punto 2.
 
 * Enviar oficio con 90 días de anticipación para el Servicio Social y Prácticas Profesionales
 * Enviar oficio entre 15 a 30 días de anticipación para Servicio Social SIASS - UNAM
