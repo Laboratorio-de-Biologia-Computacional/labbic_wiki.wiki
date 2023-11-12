@@ -108,5 +108,21 @@ Para solicitudes mayores, hablar con el Ing. Omar A. Vértiz Díaz. Jefe del dep
 
 Para solicitar las persianas es con el Ing. Ulises ext 5138.
 
+## Solicitud de viáticos
+Para obtener viáticos para ir a eventos (solo investigadoras), el procedimiento es el siguiente: Avisar a Adriana que se asistirá a un evento en el año (e.g. este año fue en marzo, 2022), se debe incluir la siguiente información:
+
+* Nombre del evento
+* Periodo del evento - número de días de comisión
+* PDF con el programa del evento o carta invitación que indique el periodo
+* Carta de aceptación de presentación oral en el evento
+* Monto que se solicita de gastos (inscripción, pasajes, viáticos: incluye comidas y hotel 989 pesos al día)
+
+Una vez que se acepta el evento, se debe realizar el cálculo detallado de todos los gastos (con Adriana), esto se envia a Liliana de presupuestos y una vez que ella lo aprueba y se asegura de que hay presupuesto entonces:
+
+* Ir a la página de formatos: https://www.gob.mx/salud/iner/documentos/formatos-de-comision1. Dependiendo del tipo de evento son los formatos que se van a llenar
+* Una vez que se han llenado los formatos, enviar por e-mail a Liliana a [libarra@iner.gob.mx](mailto:libarra@iner.gob.mx)
+para que los revise. Ya que sean aprobados por ella, imprimir y llevar con Lulú para firma con Joaquín.
+* Ya que estén listos hay que llevar todos en físico con Liliana.
+
 # Externos INER
 ## Proceso de titulación alumnos de la Universidad Juárez Autónoma de Tabasco (UJAT)
