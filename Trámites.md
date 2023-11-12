@@ -1,6 +1,6 @@
 # Internos INER
 * [Directorio del INER](https://drive.google.com/file/d/15gL8RcxoIs5RiJnr7whSUQNgfEO2YApL/view?usp=sharing)
-* [Hoja membretada INER 2022](https://docs.google.com/document/d/1OvJits8PbBDVQY893C9vAqW_xWuObpXZbedf5STIFfk/edit?usp=sharing) 
+* [Hoja membretada INER 2023](https://docs.google.com/document/d/1LOgYc6Wir77zbeGg0SMeYxzeix4xCFnq/edit?usp=sharing&ouid=117300881915595890489&rtpof=true&sd=true) 
 
 
 ## Dar de alta una computadora
