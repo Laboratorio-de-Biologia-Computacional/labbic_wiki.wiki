@@ -11,8 +11,65 @@
 5. Llevar a Redes la SW con sello de recibido y de ser posible el equipo, si no solicitar configuración *in situ*.
 6. Presentar el RBPT [o formato de ingreso de equipo] en la entrada del INER al salir de la institución con el equipo.
 
+## Ingreso de nuevo estudiante 
 
+1. Escribir un correo dirigido a la Dra. Margarita Fernández Vega, Jefa del Departamento de Formación de Pregrado
+[dra.fernandez.iner@gmail.com](mailto:dra.fernandez.iner@gmail.com)
+Con copia a [formacionpregrado.2019@gmail.com](mailto:formacionpregrado.2019@gmail.com)
+En dicho correo se debe mandar una carta solicitando la realización del servicio social o tesis donde se informe la aceptación del o la estudiante, siempre y cuando se cumpla con:
 
+* Promedio mínimo de 8
+* Créditos cubiertos al menos con un 75%
+
+Datos de el o la estudiante:
+* Nombre y apellidos
+* Número de cuenta/matrícula/boleta
+* Carrera de procedencia
+* Promedio
+* Institución educativa
+* Actividad a realizar: Servicio social, tesis, prácticas, estadías, rotaciones, verano e invierno científico, etc.
+* Periodo (con día mes y año)
+* Horario
+* Describir actividades a realizar
+* Firma de la tutora y Vo. Bo. del jefe del área
+
+IMPORTANTE: Es importante considerar que la respuesta puede tomar tiempo (tal como se establece en los puntos de abajo o inclusive puede demorar una semana) sin embargo, se pueden ir preparando los requisitos que se pedirían, los cuales están indicados en el punto 2.
+
+* Enviar oficio con 90 días de anticipación para el Servicio Social y Prácticas Profesionales
+* Enviar oficio entre 15 a 30 días de anticipación para Servicio Social SIASS - UNAM
+* Enviar oficio con 30 días de anticipación para Tesis, Estancias, Estadías, Veranos, Inviernos, etc
+
+Requisitos indicados en el [tríptico](https://drive.google.com/file/d/1mWC2U78GtLyT-1Xtc6sx0_pNUD6izkQc/view).
+Carta de aceptación del asesor o tutor dirigida a:
+Dr. Juan Carlos Vázquez García
+Director de enseñanza
+[drjcvazquez@gmail.com](mailto:drjcvazquez@gmail.com)
+La carta debe contar con:
+* Papel membretado
+* Nombre(s) y apellidos del alumno o la alumna
+* Número de cuenta/boleta/matrícula
+* Nombre de la carrera
+* Actividad a realizar
+* Semestre cursado
+* Periodo
+* Número de horas a cubrir
+
+En cualquier caso: 
+
+* Tres fotografías recientes tamaño infantil de frente
+* Historial académico (promedio mínimo de 8)
+* INE
+* CURP
+* Ante cualquier contingencia, llevar una copia de la credencial de la institución de procedencia del alumno o la alumna.
+* Comprobantes de vacunación de [COVID-19](https://cvcovid.salud.gob.mx/). Es recomendable contar con la vacunación de la influenza (centro de salud correspondiente).
+
+Una vez que se entregue toda la documentación del punto 2 y 3, se dará un “Registro de Estudiantes que realizan Actividad Académica de Pregrado” junto con un “Aviso de Privacidad” por duplicado y un “Aviso de Privacidad Integral Dirección de Enseñanza”, los cuales tendrán que ser llenado por el o la alumna.
+
+Por último, será entregado un par de trípticos del Reglamento Interno junto con el tríptico de [Información General](https://drive.google.com/file/d/1mWC2U78GtLyT-1Xtc6sx0_pNUD6izkQc/view).
+
+Teléfono de la Dra. Margarita Ext.: 5222 - a partir de las 8 am <- Ella es la persona que debemos contactar, quien responde la extensión es la asistente Magnolia Gómez.
+
+Otro contacto: Sandra Cotero - a partir de 7:30 am, Servicios Sociales Ext: 5326.
 
 # Externos INER
 ## Proceso de titulación alumnos de la Universidad Juárez Autónoma de Tabasco (UJAT)
