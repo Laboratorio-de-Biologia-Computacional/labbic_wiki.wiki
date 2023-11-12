@@ -90,5 +90,9 @@ Es el permiso que se solicita para asistir a un congreso (e.g. duración de una 
 Si el permiso tiene una duración de dos semanas o más aprox - hay que redactar un oficio, del Director de Investigación a Relaciones Laborales (preguntar con el Lic. Xavier Olea [luis.olea@iner.gob.mx](mailto:luis.olea@iner.gob.mx)). Este documento puede realizarlo la Lic. Adriana Espinosa.
 Ambos documentos llevan firma del Director de Investigación.
 
+## Reporte de evaluación de desempeño
+Cada determinado tiempo se requiere [evaluar el desempeño](https://drive.google.com/file/d/1FOPWiax5cbUNl7AWHF3NsInkWx8p7gMP/view?usp=sharing) del personal del laboratorio
+Se debe llenar el siguiente [formato a](https://drive.google.com/file/d/1LxCrj3AusNr2Qoaqlk1Wiytu9qOvvQfL/view?usp=sharing) y entregar con la Lic. Araceli Guillén Rea Jefa del Departamento de Empleo y Capacitación (Edificio principal subiendo a la izquierda).
+
 # Externos INER
 ## Proceso de titulación alumnos de la Universidad Juárez Autónoma de Tabasco (UJAT)
