@@ -124,5 +124,17 @@ Una vez que se acepta el evento, se debe realizar el cálculo detallado de todos
 para que los revise. Ya que sean aprobados por ella, imprimir y llevar con Lulú para firma con Joaquín.
 * Ya que estén listos hay que llevar todos en físico con Liliana.
 
+## Solicitud de víveres, farmacia y almacén
+
+* Para víveres, contactar a la Lic. Gabriela López Ríos, Jefa del Departamento de Alimentación y Nutrición. Se puede solicitar, hidratación, cantidad de hidratación, curante qué tiempo.
+
+* En almacén, usualmente se obtiene papelería.
+
+* En farmacia, podemos conseguir cubrebocas y gel alcohol para las manos.
+
+Los vales deben ser firmados primero por Adriana, después se llevan a Control de Bienes para que lo autorice L.C. Genaro Leopoldo, Maximiliano Peralta. Y una vez hecho esto, se puede proceder a ir a las diferentes áreas para canjear el vale. 
+
+Revisar la lista de lo que se puede pedir [aquí](https://docs.google.com/spreadsheets/d/1LFoPaE1vZ9kd3OrQOySE9FagxKaq11wB/edit?usp=sharing&ouid=108713018298005478988&rtpof=true&sd=true).
+
 # Externos INER
 ## Proceso de titulación alumnos de la Universidad Juárez Autónoma de Tabasco (UJAT)
