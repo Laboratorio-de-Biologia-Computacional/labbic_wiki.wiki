@@ -77,13 +77,13 @@ Se deben firmar las tarjetas con el cambio de muebles, todo de acuerdo al númer
 ## Dar de baja un bien del inventario
 La baja se realiza con el C. Daniel Zarco Cruz de Almacén de Activo Fijo. Se debe llenar un formato.
 
-## Imprimir un póster
-Para realizar la impresión de póster se debe considerar lo siguiente: 
+## Imprimir un póster (o señaléctica)
+Para realizar la impresión de un póster se debe considerar lo siguiente: 
 * Debe existir presupuesto para imprimir dicho póster, de preferencia se debe planear con tiempo y apartar dicho monto. 
 * Se debe conseguir el formato impreso que está en el área de audiovisuales (solicitarlo físicamente). 
 * Se debe llenar el documento, y debe ir firmado por el Director de investigación.
 * Una vez que esté listo se deja en el área de audiovisuales para que sea firmado y aprobado por dicha área (preguntar en extensión 5147).
-* El póster debe ser enviado por e-mail a [audiovisualiner@gmail.com](mailto:audiovisualiner@gmail.com) para que sea revisado en cuanto a medidas, calidad, etc, previo a su impresión. La entrega es de 2 días, y su horario se extiende hasta las 5 pm, pero es mejor preguntar antes la fecha de entrega.
+* El póster debe ser enviado por e-mail a [audiovisualiner@gmail.com](mailto:audiovisualiner@gmail.com) para que sea revisado en cuanto a medidas, calidad, etc, previo a su impresión. La entrega es de 2 días, y su horario se extiende hasta las 5 pm, pero es mejor preguntar antes la fecha de entrega. Se puede realizar un oficio con número de folio, dirigido a la Lic. Hilding Beet Barbosa Hermosillo, Titular de la Oficina de Audiovisual. 
 
 ## Permiso de comisión 
 Es el permiso que se solicita para asistir a un congreso (e.g. duración de una semana), se realiza [una solicitud de beca-tiempo](http://www.iner.salud.gob.mx/descargas/comisioncapacitacion/FORMATO-INER-CCMC-01072017.pdf). Un ejemplo de cómo se llena este formato se encuentra en la carpeta de Asistencia - Revisar mes de noviembre 2022.
