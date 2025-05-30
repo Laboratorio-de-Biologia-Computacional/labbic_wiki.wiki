@@ -20,7 +20,7 @@ Jhonny Rodríguez López (Bachelor in Genomic Science, Universidad Juárez Autó
 
 B.S. Luis Alberto Meza Cova (Master in Biochemistry, UNAM - INER)
 
-B.S. Alfredo Morales Salazar (Master in Biological Sciences, UNAM - INER)
+[B.S. Alfredo Morales Salazar](https://aelfraed.carrd.co/), Master in Biological Sciences, UNAM - INER
 
 # Visitors
 
